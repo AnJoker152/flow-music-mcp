@@ -29,7 +29,7 @@ AI Assistant (Antigravity / Claude / Cursor)
 ### 1. 克隆并编译
 
 ```bash
-git clone https://github.com/junshang128-svg/flow-music-mcp.git
+git clone https://github.com/AnJoker152/flow-music-mcp.git
 cd flow-music-mcp
 npm install
 npm run build
